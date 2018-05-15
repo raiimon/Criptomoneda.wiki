@@ -1,0 +1,38 @@
+# CryptoMine
+
+Getting Started
+Prerequisites
+Install Ionic
+
+<p align="center">
+  <b>Some Links:</b><br>
+  <a href="#">Link 1</a> |
+  <a href="#">Link 2</a> |
+  <a href="#">Link 3</a>
+  <br><br>
+  <img src="http://s.4cdn.org/image/title/105.gif">
+</p>
+
+npm install -g cordova ionic
+Install dependencies
+
+npm install
+Run the app
+Dev :
+
+npm run ionic:serve
+Build
+iOS :
+
+npm run build:ios
+Android :
+
+npm run build:android
+Built With
+Ionic - Hybrid mobile app framework
+CoinMarketCap API - Cryptocurrency Market Capitalizations
+Cryptocurrency Icons - A set of icons for all the main cryptocurrencies
+Inspiration
+wesharehoodies - react-native-redux-crypto-tracker
+License
+This project is licensed under the GNU GPLv3 License - see the LICENSE.md file for details
